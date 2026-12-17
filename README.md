@@ -1,4 +1,4 @@
-# Hi! My name is Luigi Fanaro and I am Frontend Developer.
+# Hi! My name is Luigi Fanaro and I am Senior Frontend Engineer.
 
 I am a Frontend Developer with a passion for learning new technologies and solving problems. I am very interested in the React ecosystem and I am currently learning Next.js and TypeScript. I am also interested in the ASP.NET ecosystem and I am currently learning C#. Today I am working more with React and Next.js, but I am always open to learning new technologies.
 
